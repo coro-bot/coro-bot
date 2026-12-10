@@ -1,7 +1,8 @@
 Operations Engineer
 
 Dabbles in  
--Unity  
+-Unity
+-AI harness engineering
 
 
 Specializing in Windows server platforms  
